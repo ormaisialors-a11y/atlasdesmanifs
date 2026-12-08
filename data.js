@@ -3665,6 +3665,31 @@ window.ATLAS = {
    "source": {},
    "note": "",
    "ajoute": "2026-12-08"
+  },
+  {
+   "id": "p-202612080951-gikb",
+   "texte": "Tuba pas nous faire taire",
+   "ville": "Marseille",
+   "manif": "",
+   "registre": [
+    "Jeu de mots",
+    "Détournement"
+   ],
+   "sujet": [],
+   "forme": [
+    "Instruments"
+   ],
+   "references": [
+    "Musique"
+   ],
+   "auteur": "",
+   "photo": {
+    "credit": "@ensemblepopulairedemarseille",
+    "fichier": "photos/p-202612080951-gikb.jpg"
+   },
+   "source": {},
+   "note": "",
+   "ajoute": "2026-12-08"
   }
  ],
  "tactiques": [
