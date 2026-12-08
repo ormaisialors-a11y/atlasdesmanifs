@@ -3840,6 +3840,31 @@ window.ATLAS = {
    "source": {},
    "note": "",
    "ajoute": "2026-12-08"
+  },
+  {
+   "id": "p-202612081000-o9ka",
+   "texte": "En chœur et encore",
+   "ville": "Marseille",
+   "manif": "",
+   "registre": [
+    "Jeu de mots",
+    "Détournement"
+   ],
+   "sujet": [],
+   "forme": [
+    "Inscription"
+   ],
+   "references": [
+    "Musique"
+   ],
+   "auteur": "",
+   "photo": {
+    "credit": "@ensemblepopulairedemarseille",
+    "fichier": "photos/p-202612081000-o9ka.jpg"
+   },
+   "source": {},
+   "note": "",
+   "ajoute": "2026-12-08"
   }
  ],
  "tactiques": [
