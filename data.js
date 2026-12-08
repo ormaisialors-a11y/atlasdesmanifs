@@ -3566,6 +3566,30 @@ window.ATLAS = {
    "source": {},
    "note": "La manifestation avait lieu le jour d'Halloween.",
    "ajoute": "2026-11-23"
+  },
+  {
+   "id": "p-202612080947-wkov",
+   "texte": "Ensemble Populaire de Marseille",
+   "ville": "Marseille",
+   "manif": "",
+   "registre": [
+    "Musique"
+   ],
+   "sujet": [],
+   "forme": [
+    "Dessin"
+   ],
+   "references": [
+    "Musique"
+   ],
+   "auteur": "",
+   "photo": {
+    "credit": "@ensemblepopulairedemarseille",
+    "fichier": "photos/p-202612080947-wkov.jpg"
+   },
+   "source": {},
+   "note": "Série de Pancartes en lien avec l'ensemble populaire de Marseille",
+   "ajoute": "2026-12-08"
   }
  ],
  "tactiques": [
