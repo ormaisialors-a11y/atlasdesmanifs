@@ -3715,6 +3715,31 @@ window.ATLAS = {
    "ajoute": "2026-12-08"
   },
   {
+   "id": "p-202612080954-ib4j",
+   "texte": "Guitares générales",
+   "ville": "Marseille",
+   "manif": "",
+   "registre": [
+    "Jeu de mots",
+    "Détournement"
+   ],
+   "sujet": [],
+   "forme": [
+    "Instruments"
+   ],
+   "references": [
+    "Musique"
+   ],
+   "auteur": "",
+   "photo": {
+    "credit": "@ensemblepopulairedemarseille",
+    "fichier": "photos/p-202612080954-ib4j.jpg"
+   },
+   "source": {},
+   "note": "",
+   "ajoute": "2026-12-08"
+  },
+  {
    "id": "p-202612080954-tp9q",
    "texte": "Soubalétatpolicier",
    "ville": "Marseille",
