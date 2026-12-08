@@ -3763,6 +3763,32 @@ window.ATLAS = {
    "source": {},
    "note": "",
    "ajoute": "2026-12-08"
+  },
+  {
+   "id": "p-202612080956-xnfw",
+   "texte": "Marseille !\r\nMarseille !",
+   "ville": "Marseille",
+   "manif": "",
+   "registre": [
+    "Jeu de mots",
+    "Détournement"
+   ],
+   "sujet": [],
+   "forme": [
+    "Inscription",
+    "Symboles"
+   ],
+   "references": [
+    "Musique"
+   ],
+   "auteur": "",
+   "photo": {
+    "credit": "@ensemblepopulairedemarseille",
+    "fichier": "photos/p-202612080956-xnfw.jpg"
+   },
+   "source": {},
+   "note": "La note est un FA => anti-fa",
+   "ajoute": "2026-12-08"
   }
  ],
  "tactiques": [
