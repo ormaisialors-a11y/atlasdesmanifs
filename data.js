@@ -3615,6 +3615,31 @@ window.ATLAS = {
    "source": {},
    "note": "",
    "ajoute": "2026-12-08"
+  },
+  {
+   "id": "p-202612080949-41bk",
+   "texte": "Liberté \r\nÉgalité\r\nClarinettes",
+   "ville": "Marseille",
+   "manif": "",
+   "registre": [
+    "Humour",
+    "Détournement"
+   ],
+   "sujet": [],
+   "forme": [
+    "Inscription"
+   ],
+   "references": [
+    "Musique"
+   ],
+   "auteur": "",
+   "photo": {
+    "credit": "@ensemblepopulairedemarseille",
+    "fichier": "photos/p-202612080949-41bk.jpg"
+   },
+   "source": {},
+   "note": "",
+   "ajoute": "2026-12-08"
   }
  ],
  "tactiques": [
